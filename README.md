@@ -13,12 +13,12 @@ Me apasiona entender el ciclo de vida completo de las aplicaciones, garantizando
 * **Bases de Datos:** SQL avanzado, MySQL, Neo4j (NoSQL).
 * **Desarrollo & DevOps:** PHP/Laravel, Diseño de APIs REST, Git, GitHub.
 
-### Proyectos Destacados (En desarrollo)
+### Proyectos Destacados 
 
 1. **[Pipeline-de-Datos-ETL](https://github.com/jorgemusin2005-droid/Pipeline-de-Datos-ETL):** Pipeline ETL automatizado con Apache Spark y Python.
 2. **[Despliegue-Automatizado-de-Infraestructura-Web-Multicapa-con-Docker](https://github.com/jorgemusin2005-droid/Despliegue-Automatizado-de-Infraestructura-Web-Multicapa-con-Docker):** Despliegue de infraestructura web multicapa con Docker.
 3. **[API-REST-Escalable-para-Integraci-n-de-Modelos-de-Inteligencia-Artificial](https://github.com/jorgemusin2005-droid/API-REST-Escalable-para-Integraci-n-de-Modelos-de-Inteligencia-Artificial):** API REST escalable de backend para servicios de IA.
-4. **[Sistema automatizado de monitorización de redes y servidores](#):** Sistema automatizado de monitorización de redes y servidores.
+
 
 **Conecta conmigo:**
 
