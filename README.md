@@ -1,27 +1,7 @@
-# Hola, soy Jorge Pérez
+# Jorge Pérez del Rey
 
-**SysAdmin | Cloud, DevOps & Data Engineer**
+**Junior DevOps / Cloud & Systems** · Guadalajara, España
 
-Soy un Técnico Superior en ASIR especializado en Inteligencia Artificial y Big Data. Mi perfil es híbrido: conecto el mundo del desarrollo (Backend) con la infraestructura (Sistemas/Cloud) y las operaciones de datos (DataOps/DevOps).
+[Visita mi portfolio actualizado en GitHub](https://github.com/jorgemusin2005-droid). Allí encontrarás mis proyectos de Linux, Docker y automatización, con capturas, pruebas y resultados de ejemplo.
 
-Me apasiona entender el ciclo de vida completo de las aplicaciones, garantizando infraestructuras escalables, seguras y eficientes.
-
-### Mi Stack Tecnológico:
-
-* **Sistemas & Cloud:** Linux (Ubuntu/Debian), Windows Server, Docker, Redes TCP/IP.
-* **Data & IA:** Big Data, Apache Spark, Python, Jupyter Notebook.
-* **Bases de Datos:** SQL avanzado, MySQL, Neo4j (NoSQL).
-* **Desarrollo & DevOps:** PHP/Laravel, Diseño de APIs REST, Git, GitHub.
-
-### Proyectos Destacados 
-
-1. **[Pipeline-de-Datos-ETL](https://github.com/jorgemusin2005-droid/Pipeline-de-Datos-ETL):** Pipeline ETL automatizado con Apache Spark y Python.
-2. **[docker-compose-task-manager](https://github.com/jorgemusin2005-droid/docker-compose-task-manager):** Despliegue de infraestructura web multicapa con Docker.
-3. **[API-REST-Escalable-para-Integraci-n-de-Modelos-de-Inteligencia-Artificial](https://github.com/jorgemusin2005-droid/API-REST-Escalable-para-Integraci-n-de-Modelos-de-Inteligencia-Artificial):** API REST escalable de backend para servicios de IA.
-
-
-**Conecta conmigo:**
-
-* [LinkedIn](https://www.linkedin.com/in/jorgeperez2523)
-* **Email:** [jorgemusin.2005@gmail.com](mailto:jorgemusin.2005@gmail.com)
-
+[CV en inglés](https://github.com/jorgemusin2005-droid/jorgemusin2005-droid/blob/main/CV.md) · [LinkedIn](https://www.linkedin.com/in/jorgeperez2523/)
